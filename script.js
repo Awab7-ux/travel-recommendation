@@ -63,6 +63,8 @@ async function searchDestinations(keyword) {
       results = data.beaches;
     } else if (normalizedKeyword.includes("temple")) {
       results = data.temples;
+    } else if (normalizedKeyword.includes("countr")) {
+      results = data.countries.flatMap((country) => country.cities);
     } else {
       results = [];
       for (const country of data.countries) {
