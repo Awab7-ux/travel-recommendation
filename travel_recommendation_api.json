@@ -1,0 +1,76 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney",
+          "imageUrl": "images/sydney.jpg",
+          "description": "Take in the iconic harbor, golden beaches, and lively neighborhoods of Australia's most famous city."
+        },
+        {
+          "name": "Melbourne",
+          "imageUrl": "images/melbourne.jpg",
+          "description": "Explore a creative city of hidden laneways, excellent coffee, and Victorian-era character."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo",
+          "imageUrl": "images/tokyo.jpg",
+          "description": "Discover a city where quiet shrines, neon-lit streets, and world-class food sit side by side."
+        },
+        {
+          "name": "Kyoto",
+          "imageUrl": "images/kyoto.jpg",
+          "description": "Wander serene gardens, historic lanes, and traditional tea houses in Japan's cultural heart."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "cities": [
+        {
+          "name": "Rio de Janeiro",
+          "imageUrl": "images/rio.jpg",
+          "description": "Feel the rhythm of Rio between mountain viewpoints, colorful streets, and sweeping beaches."
+        },
+        {
+          "name": "Salvador",
+          "imageUrl": "images/salvador.jpg",
+          "description": "Experience Afro-Brazilian culture, colonial architecture, and vibrant music on the Bahia coast."
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "name": "Fushimi Inari Shrine",
+      "imageUrl": "images/temple1.jpg",
+      "description": "Follow thousands of vivid vermilion torii gates through the forested hills of Kyoto."
+    },
+    {
+      "name": "Senso-ji Temple",
+      "imageUrl": "images/temple2.jpg",
+      "description": "Visit Tokyo's oldest temple, a lively place of Buddhist tradition in the Asakusa district."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Bondi Beach",
+      "imageUrl": "images/beach1.jpg",
+      "description": "Enjoy a famous stretch of Sydney coastline known for surf, coastal walks, and lively beach culture."
+    },
+    {
+      "name": "Copacabana Beach",
+      "imageUrl": "images/beach2.jpg",
+      "description": "Stroll Rio's sweeping crescent of sand, framed by mountain views and the city's unmistakable energy."
+    }
+  ]
+}

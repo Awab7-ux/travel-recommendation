@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find your next unforgettable destination with TravelBloom.">
+  <title>TravelBloom | Find your next escape</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html">TravelBloom</a>
+      <div class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <form class="search-form" id="search-form" role="search">
+        <label class="visually-hidden" for="search-input">Search destinations</label>
+        <input id="search-input" type="search" placeholder="Search destinations..." autocomplete="off">
+        <button class="button button-search" type="submit">Search</button>
+        <button class="button button-reset" id="reset-button" type="reset">Reset</button>
+      </form>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Find your somewhere</p>
+        <h1>Make room for <span>the extraordinary.</span></h1>
+        <p class="hero-copy">From sunlit shores to ancient wonders, discover places that stay with you long after the journey ends. Your next story starts here.</p>
+        <a class="button button-primary" href="#results">Explore destinations</a>
+      </div>
+      <div class="hero-note">
+        <span class="hero-note-mark" aria-hidden="true">✦</span>
+        <p>Go somewhere<br><strong>that moves you.</strong></p>
+      </div>
+    </section>
+
+    <section class="results-section" id="results" aria-labelledby="results-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Curated for you</p>
+          <h2 id="results-heading">Where will you go?</h2>
+        </div>
+        <p class="results-hint">Search for a country, city, beach, or temple.</p>
+      </div>
+      <div class="results-grid" id="results-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="index.html">TravelBloom</a><p>Go well. Come back changed.</p></footer>
+</body>
+</html>
